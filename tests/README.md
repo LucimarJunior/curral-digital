@@ -1,0 +1,2 @@
+# Testes de regressão
+Usar somente fixtures sintéticas e ambiente isolado. Já existe supabase/tests/trutest_import_rollback.sql; revisar antes de executar. Matriz inicial: repetição de operações, IDE/IDV, datas Tru-Test, rollback, peso mais recente, isolamento entre proprietários, referências cruzadas, preservação de históricos e concorrência. Cada teste deve apontar para ID em audits/REGISTRO-DE-ERROS.md. Nenhum teste novo de negócio foi executado nesta etapa.

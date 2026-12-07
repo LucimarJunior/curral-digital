@@ -1,0 +1,2 @@
+# Requisitos
+Preservar IDE globalmente único e IDV único por fazenda, sem sobrescrever identificadores; pesagens com data real, GMD/GPV, classificação, lotes/pastos, sanidade e reprodução. Isolamento entre proprietários e consistência animal/fazenda. Importações repetidas não devem duplicar registros. Operações de estoque e históricos devem ser transacionais e rastreáveis. Novos módulos não podem degradar os existentes. Critérios detalhados de cada mudança devem ser registrados antes da implementação.
